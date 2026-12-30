@@ -24,7 +24,11 @@ I also like making Linux feel like my own. My desktop runs Hyprland on Arch Linu
 | ![](assets/icons/cube.svg) **3D printing** | Creality Ender 3 |
 
 <details>
-<summary><strong>My setup</strong></summary>
+<summary><strong>My setup · Hyprland desktop & hardware</strong></summary>
+
+[![My Hyprland desktop with a cyan globe, system gauges and Quickshell status bar](assets/desktop.png)](assets/desktop.png)
+
+*Arch Linux with Hyprland and Quickshell, shown with sample data.* · [Dotfiles](https://github.com/LinosLab/dotfiles) (private)
 
 | Component | Details |
 | --- | --- |
